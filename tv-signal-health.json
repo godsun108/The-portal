@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T12:54:14.302Z",
+  "generatedAt": "2026-12-18T22:00:57.867Z",
   "note": "Server-side manifest reachability is NOT proof of playback, authorization, geography or device compatibility.",
   "summary": {
     "checked": 5,
@@ -21,7 +21,7 @@
       "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8",
       "manifestStatus": "manifest_reachable",
       "http": 200,
-      "latencyMs": 740,
+      "latencyMs": 244,
       "deviceConfirmed": true,
       "detail": "HTTP response received"
     },
@@ -30,7 +30,7 @@
       "url": "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8",
       "manifestStatus": "manifest_reachable",
       "http": 200,
-      "latencyMs": 167,
+      "latencyMs": 163,
       "deviceConfirmed": true,
       "detail": "HTTP response received"
     },
@@ -39,7 +39,7 @@
       "url": "https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
       "manifestStatus": "manifest_reachable",
       "http": 200,
-      "latencyMs": 243,
+      "latencyMs": 256,
       "deviceConfirmed": true,
       "detail": "HTTP response received"
     },
@@ -48,7 +48,7 @@
       "url": "https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8",
       "manifestStatus": "manifest_reachable",
       "http": 200,
-      "latencyMs": 353,
+      "latencyMs": 364,
       "deviceConfirmed": true,
       "detail": "HTTP response received"
     }
