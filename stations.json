@@ -260,12 +260,16 @@
       "id": "library",
       "label": "LIBRARY",
       "glyph": "✧",
-      "line": "read the scriptures and explore ancient writings",
+      "line": "read the scriptures, study symbols and explore ancient writings",
       "status": "preview",
       "rooms": [
         [
           "LIVING SCRIPTURES",
           "living-scriptures.html"
+        ],
+        [
+          "MASTER SYMBOL ENCYCLOPEDIA",
+          "sacred-symbols/"
         ]
       ]
     }
