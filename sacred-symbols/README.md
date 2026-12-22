@@ -80,3 +80,8 @@ Agrippa's reported talismanic virtues are historical beliefs, not scientifically
 ## Portal exhibit
 
 The browser exhibit is in the sacred-symbols folder. It is self-contained, responsive, and uses no external JavaScript or paid dependencies.
+
+
+## Volume II working dossiers
+
+The interactive companion `volume-ii.html` contains Entries 002–050, organized under the ten planned subject areas. Each dossier follows the ten-part permanent entry architecture and includes a research caution. These are working research drafts: source leads are not final citations until the exact edition, page, manuscript folio or museum object record is checked. Items with unresolved provenance or variant forms are explicitly marked for further research.
